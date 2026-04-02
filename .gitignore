@@ -1,0 +1,11 @@
+# Exclude node modules
+node_modules
+
+# Exclude the compiled project
+dist/*
+
+# But Include the demo_assets folder
+!dist/demo_assets/
+
+# And Include the game assets folder
+!dist/game_assets/
